@@ -1,0 +1,1 @@
+setDrag({ id, offsetX, offsetY, originalSize, originalParentId: window?.parentId || null })
